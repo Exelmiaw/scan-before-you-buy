@@ -1,0 +1,36 @@
+{
+  "name": "scan-before-you-buy",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "prebuild": "expo prebuild --platform android",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana-mobile/mobile-wallet-adapter-protocol": "^2.1.5",
+    "@solana-mobile/mobile-wallet-adapter-protocol-web3js": "^2.1.5",
+    "@solana/web3.js": "^1.99.0",
+    "buffer": "^6.0.3",
+    "expo": "~58.0.20",
+    "expo-blur": "*",
+    "expo-camera": "*",
+    "expo-linear-gradient": "*",
+    "expo-status-bar": "*",
+    "react": "19.3.0",
+    "react-native": "0.88.0",
+    "react-native-get-random-values": "*"
+  },
+  "devDependencies": {
+    "@babel/core": "*",
+    "@types/react": "*",
+    "babel-preset-expo": "*",
+    "typescript": "*"
+  },
+  "overrides": {
+    "@babel/helpers": "7.29.19"
+  },
+  "private": true,
+  "_comment": "Versions match official solana-mobile expo-web3js-wallet template (Expo ~58, RN 0.88, React 19.3). '*' expo-* modules: pin with `npx expo install expo-blur expo-camera expo-linear-gradient expo-status-bar react-native-get-random-values` so native versions match SDK 58. @babel/helpers override: upstream broken pin ^7.29.20 does not exist (see TOOLCHAIN.md). MWA: template ships @wallet-ui/react-native-web3js (hook/provider API); this source keeps the guarded @solana-mobile transact() path which needs no provider tree \u2014 see README."
+}

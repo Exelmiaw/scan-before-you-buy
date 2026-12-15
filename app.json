@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Scan Before You Buy",
+    "slug": "scan-before-you-buy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "scanbeforeyoubuy",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#050507"
+    },
+    "android": {
+      "package": "fun.scanbeforeyoubuy.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#050507"
+      },
+      "permissions": [
+        "CAMERA"
+      ],
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Scan Before You Buy to scan a token QR code."
+        }
+      ]
+    ],
+    "newArchEnabled": true
+  }
+}

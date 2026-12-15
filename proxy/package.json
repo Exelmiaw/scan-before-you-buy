@@ -1,0 +1,1 @@
+{"description":"CoinGecko onchain proxy for Scan Before You Buy. Key from env only.","engines":{"node":">=18"},"name":"seeker-scan-proxy","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
